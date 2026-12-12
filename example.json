@@ -1,0 +1,13 @@
+{
+  "query": "example networking documentation",
+  "limit": 5,
+  "fixture": {
+    "results": [
+      {
+        "title": "Example",
+        "url": "https://example.test/docs",
+        "content": "Synthetic result"
+      }
+    ]
+  }
+}
